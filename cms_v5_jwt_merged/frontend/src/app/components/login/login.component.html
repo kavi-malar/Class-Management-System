@@ -1,0 +1,240 @@
+
+<div class="flex flex-col md:flex-row min-h-screen">
+
+  <!-- Branding section -->
+  <div class="w-full lg:flex-1 flex items-center justify-center p-6 sm:p-10 lg:p-12 bg-[linear-gradient(135deg,#4f46e5_0%,#1e1b4b_100%)]">
+    <div class="text-white max-w-[420px]">
+
+      <div class="w-[80px] h-[80px] bg-white/15 rounded-[20px] flex items-center justify-center text-[2.5rem] mb-6">
+        <i class="fas fa-school"></i>
+      </div>
+
+      <h1 class="text-[2rem] font-extrabold mb-4">
+        Class Management System
+      </h1>
+
+      <p class="text-base opacity-[0.85] mb-7 leading-[1.7]">
+        Integrated timetable, room allocation and projector management with live SMS alerts.
+      </p>
+
+      <div class="flex flex-col gap-[0.65rem] mb-7">
+        <div class="flex items-center gap-3 text-[0.88rem] opacity-90">
+          <i class="fas fa-check-circle text-[#a5f3fc]"></i>
+          Multi-class timetable management
+        </div>
+
+        <div class="flex items-center gap-3 text-[0.88rem] opacity-90">
+          <i class="fas fa-check-circle text-[#a5f3fc]"></i>
+          Live room allocation board (101–130)
+        </div>
+
+        <div class="flex items-center gap-3 text-[0.88rem] opacity-90">
+          <i class="fas fa-check-circle text-[#a5f3fc]"></i>
+          Projector inventory tracking
+        </div>
+
+        <div class="flex items-center gap-3 text-[0.88rem] opacity-90">
+          <i class="fas fa-check-circle text-[#a5f3fc]"></i>
+          Admin monitoring dashboard
+        </div>
+
+        <div class="flex items-center gap-3 text-[0.88rem] opacity-90">
+          <i class="fas fa-check-circle text-[#a5f3fc]"></i>
+          Real-time SMS notifications
+        </div>
+      </div>
+
+      <div class="flex gap-3 flex-wrap mt-4">
+
+        <span class="px-3 py-2 rounded-full text-xs font-semibold flex items-center gap-2  bg-[#fef3c7] text-[#92400e]">
+          <i class="fas fa-shield-alt"></i> Admin
+        </span>
+
+        <span class="px-3 py-2 rounded-full text-xs font-semibold flex items-center gap-2 bg-[#dbeafe] text-[#1d4ed8]">
+          <i class="fas fa-chalkboard-teacher"></i> Teacher
+        </span>
+
+        <span class="px-3 py-2 rounded-full text-xs font-semibold flex items-center gap-2 bg-[#ede9fe] text-[#5b21b6]">
+          <i class="fas fa-user-tie"></i> CR
+        </span>
+
+        <span class="px-3 py-2 rounded-full text-xs font-semibold flex items-center gap-2 bg-[#d1fae5] text-[#065f46]">
+          <i class="fas fa-user-graduate"></i> Student
+        </span>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Login form panel -->
+  <div class="w-full lg:w-[520px] lg:flex-none flex items-center justify-center p-6 sm:p-8 bg-slate-50">
+
+    <div class="w-full max-w-[420px]">
+
+      <!-- Login heading -->
+      <div class="mb-6">
+        <h2 class="text-[1.75rem] font-bold text-[#1e293b]">
+          Welcome Back
+        </h2>
+
+        <p class="text-[#64748b] mt-[0.3rem]">
+          Sign in to access your portal
+        </p>
+      </div>
+
+      <!-- Quick fill buttons -->
+      <div class="bg-white border border-[#e2e8f0] rounded-[10px] p-4 mb-6">
+
+        <div class="text-sm font-bold text-[#64748b] mb-[0.65rem] flex items-center gap-2">
+          <i class="fas fa-bolt"></i> Quick Login
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+
+          <button
+            class="px-2 py-2 border border-[#e2e8f0] bg-[#f8fafc] rounded-lg text-[0.78rem] font-semibold cursor-pointer flex items-center justify-center gap-[0.35rem] transition-all duration-200 hover:bg-[#fef3c7] hover:border-[#fcd34d] hover:text-[#92400e]"
+            (click)="fill('admin@school.edu','admin123')">
+            <i class="fas fa-shield-alt"></i> Admin
+          </button>
+
+          <button
+            class="px-2 py-2 border border-[#e2e8f0] bg-[#f8fafc] rounded-lg text-[0.78rem] font-semibold cursor-pointer flex items-center justify-center gap-[0.35rem] transition-all duration-200 hover:bg-[#dbeafe] hover:border-[#93c5fd] hover:text-[#1d4ed8]"
+            (click)="fill('arjun@school.edu','teacher123')">
+            <i class="fas fa-chalkboard-teacher"></i> Teacher
+          </button>
+
+          <button
+            class="px-2 py-2 border border-[#e2e8f0] bg-[#f8fafc] rounded-lg text-[0.78rem] font-semibold cursor-pointer flex items-center justify-center gap-[0.35rem] transition-all duration-200 hover:bg-[#ede9fe] hover:border-[#c4b5fd] hover:text-[#5b21b6]"
+            (click)="fill('cr.csea@student.edu','cr123456')">
+            <i class="fas fa-user-tie"></i> CR (CSE-A)
+          </button>
+
+          <button
+            class="px-2 py-2 border border-[#e2e8f0] bg-[#f8fafc] rounded-lg text-[0.78rem] font-semibold cursor-pointer flex items-center justify-center gap-[0.35rem] transition-all duration-200 hover:bg-[#d1fae5] hover:border-[#6ee7b7] hover:text-[#065f46]"
+            (click)="fill('rahul@student.edu','student123')">
+            <i class="fas fa-user-graduate"></i> Student
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Error message -->
+      <div
+        class="bg-[#fee2e2] text-[#991b1b] border border-[#fca5a5] rounded-lg px-[0.85rem] py-[0.65rem] mb-4 flex items-center gap-2 text-sm"
+        *ngIf="errorMsg">
+
+        <i class="fas fa-exclamation-circle"></i>
+        {{ errorMsg }}
+
+      </div>
+
+      <!-- Email field -->
+      <div class="mb-4">
+
+        <label
+          for="email"
+          class="flex items-center gap-2 text-sm font-semibold text-[#374151] mb-2">
+
+          <i class="fas fa-envelope"></i>
+          Email Address
+        </label>
+
+        <input
+          id="email"
+          type="email"
+          name="email"
+          class="w-full border border-slate-200 rounded-lg px-4 py-3 text-base outline-none font-[inherit] bg-white box-border transition-colors duration-200 focus:border-[#4f46e5]"
+          [(ngModel)]="email"
+          placeholder="Enter your email" />
+
+      </div>
+
+      <!-- Password field -->
+      <div class="mb-4">
+
+        <label
+          for="password"
+          class="flex items-center gap-[0.4rem] text-[0.85rem] font-semibold text-[#374151] mb-[0.4rem]">
+
+          <i class="fas fa-lock"></i>
+          Password
+        </label>
+
+        <div class="relative">
+
+          <input
+            id="password"
+            [type]="showPwd ? 'text' : 'password'"
+            name="password"
+            class="w-full border-slate-200 rounded-lg pl-4 py-3 pr-11 text-base outline-none font-[inherit] bg-white box-border transition-colors duration-200 focus:border-[#4f46e5]"
+            [(ngModel)]="password"
+            placeholder="Enter your password" />
+
+          <button
+            type="button"
+            class="absolute right-3 top-1/2 -translate-y-1/2 bg-transparent border-0 cursor-pointer text-slate-500"
+            (click)="showPwd = !showPwd">
+
+            <i
+              class="fas"
+              [class.fa-eye]="!showPwd"
+              [class.fa-eye-slash]="showPwd">
+            </i>
+
+          </button>
+        </div>
+      </div>
+
+      <!-- Sign in button -->
+      <button
+        class="flex items-center  gap-2 border-0 rounded-lg text-base font-semibold cursor-pointer transition-all duration-200 bg-[#4f46e5] text-white px-6 py-3 hover:bg-[#4338ca] disabled:opacity-50 disabled:cursor-not-allowed w-full justify-center mt-6"
+        [disabled]="loading || !email || !password"
+        (click)="onLogin()">
+
+        <span *ngIf="loading">
+          <i class="fas fa-circle-notch fa-spin"></i>
+          Signing in...
+        </span>
+
+        <span *ngIf="!loading">
+          <i class="fas fa-sign-in-alt"></i>
+          Sign In
+        </span>
+
+      </button>
+
+    </div>
+  </div>
+</div>
+
+<!-- Teacher class selector overlay -->
+<div
+  class="fixed inset-0 bg-black/45 z-[500] flex items-center justify-center"
+  *ngIf="showClassPicker">
+
+  <div class="bg-white rounded-2xl p-8 w-[360px] max-w-[90vw] shadow-[0_20px_60px_rgba(0,0,0,0.25)] animate-[popIn_250ms_ease]">
+
+    <h3 class="text-[1.15rem] font-extrabold text-[#1e293b] mb-[0.4rem] flex items-center gap-2">
+      <i class="fas fa-chalkboard-teacher"></i>
+      Select Class
+    </h3>
+
+    <p class="text-[#64748b] text-sm mb-5">
+      You teach multiple classes. Which class timetable would you like to view?
+    </p>
+
+    <div class="flex flex-col gap-[0.6rem]">
+
+      <button
+        class="px-[1.1rem] py-[0.8rem] border-2 border-[#e2e8f0] rounded-[10px] bg-[#f8fafc] text-left cursor-pointer text-[0.95rem] font-semibold text-[#1e293b] transition-all duration-[180ms] flex items-center gap-[0.6rem] hover:border-[#4f46e5] hover:bg-[#ede9fe] hover:text-[#4f46e5]"
+        *ngFor="let cls of teacherClasses"
+        (click)="selectTeacherClass(cls)">
+
+        <i class="fas fa-users text-[#4f46e5] w-[18px] text-center"></i>
+        {{ cls }}
+
+      </button>
+
+    </div>
+  </div>
+</div>

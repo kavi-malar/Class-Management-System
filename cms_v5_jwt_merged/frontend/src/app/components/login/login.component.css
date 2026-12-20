@@ -1,0 +1,393 @@
+/*.login-page {
+    min-height: 100vh;
+    display: flex;
+}
+
+.login-brand {
+    flex: 1;
+    background: linear-gradient(135deg, #4f46e5 0%, #1e1b4b 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+}*/
+
+/*.brand-content {
+    color: #fff;
+    max-width: 420px;
+}
+
+.brand-icon {
+    width: 80px;
+    height: 80px;
+    background: rgba(255, 255, 255, .15);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.brand-content h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.brand-content p {
+    font-size: 1rem;
+    opacity: .85;
+    margin-bottom: 1.75rem;
+    line-height: 1.7;
+}
+
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    margin-bottom: 1.75rem;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.88rem;
+    opacity: .9;
+}
+
+.feature i {
+    color: #a5f3fc;
+}
+
+.role-pills {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.role-pill {
+    padding: 0.3rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.pill-admin {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.pill-teacher {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.pill-cr {
+    background: #ede9fe;
+    color: #5b21b6;
+}
+
+.pill-student {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.login-form-panel {
+    width: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background: #f8fafc;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+}
+
+.login-header {
+    margin-bottom: 1.5rem;
+}
+
+.login-header h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.login-header p {
+    color: #64748b;
+    margin-top: 0.3rem;
+}
+
+.demo-creds {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.demo-title {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #64748b;
+    margin-bottom: 0.65rem;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.demo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.4rem;
+}
+
+.demo-btn {
+    padding: 0.45rem 0.5rem;
+    border: 1px solid #e2e8f0;
+    background: #f8fafc;
+    border-radius: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    transition: all .2s;
+}
+
+.demo-admin:hover {
+    background: #fef3c7;
+    border-color: #fcd34d;
+    color: #92400e;
+}
+
+.demo-teacher:hover {
+    background: #dbeafe;
+    border-color: #93c5fd;
+    color: #1d4ed8;
+}
+
+.demo-cr:hover {
+    background: #ede9fe;
+    border-color: #c4b5fd;
+    color: #5b21b6;
+}
+
+.demo-student:hover {
+    background: #d1fae5;
+    border-color: #6ee7b7;
+    color: #065f46;
+}
+
+.alert-error {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+    border-radius: 8px;
+    padding: 0.65rem 0.85rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 0.4rem;
+}
+
+.form-control {
+    width: 100%;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 0.6rem 0.85rem;
+    font-size: 0.9rem;
+    outline: none;
+    font-family: inherit;
+    background: #fff;
+    box-sizing: border-box;
+    transition: border-color .2s;
+}
+
+.form-control:focus {
+    border-color: #4f46e5;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper .form-control {
+    padding-right: 2.75rem;
+}
+
+.pwd-toggle {
+    position: absolute;
+    right: 0.75rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #64748b;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .2s;
+}
+
+.btn-primary {
+    background: #4f46e5;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+}
+
+.btn-primary:hover {
+    background: #4338ca;
+}
+
+.btn-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.login-submit {
+    width: 100%;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+@media (max-width:768px) {
+    .login-brand {
+        display: none;
+    }
+
+    .login-form-panel {
+        width: 100%;
+    }
+}*/
+
+/* Teacher class-picker overlay */
+/*.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .45);
+    z-index: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 2rem;
+    width: 360px;
+    max-width: 90vw;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .25);
+    animation: popIn .25s ease;
+}
+
+@keyframes popIn {
+    from {
+        transform: scale(.92);
+        opacity: 0
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1
+    }
+}
+
+.modal-card h3 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 0.4rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.modal-card p {
+    color: #64748b;
+    font-size: 0.875rem;
+    margin-bottom: 1.25rem;
+}
+
+.class-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.class-btn {
+    padding: 0.8rem 1.1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    background: #f8fafc;
+    text-align: left;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #1e293b;
+    transition: all .18s;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.class-btn:hover {
+    border-color: #4f46e5;
+    background: #ede9fe;
+    color: #4f46e5;
+}
+
+.class-btn i {
+    color: #4f46e5;
+    width: 18px;
+    text-align: center;
+}*/
+
+/*.role-pill {
+    @apply px-3 py-2 rounded-full text-xs font-semibold flex items-center gap-2;
+}*/
+
+.role-pill {
+    padding: 0.5rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}

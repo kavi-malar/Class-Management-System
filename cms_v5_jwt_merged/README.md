@@ -16,6 +16,7 @@ npm run dev
 :: Terminal 2 — Frontend
 cd frontend
 npm install
+
 ng serve
 ```
 
